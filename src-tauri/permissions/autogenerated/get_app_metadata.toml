@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-app-metadata"
+description = "Enables the get_app_metadata command without any pre-configured scope."
+commands.allow = ["get_app_metadata"]
+
+[[permission]]
+identifier = "deny-get-app-metadata"
+description = "Denies the get_app_metadata command without any pre-configured scope."
+commands.deny = ["get_app_metadata"]
